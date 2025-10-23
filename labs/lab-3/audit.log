@@ -1,0 +1,10 @@
+{
+  "audio_file": "audio_samples/test_audio.wav",
+  "transcript_file": "raw_transcript.txt",
+  "redacted_transcript_file": "output_transcript.txt",
+  "summary_audio_file": "output_summary.mp3",
+  "confidence_score": 0.6346507528927318,
+  "confidence_level": "LOW",
+  "redactions": [],
+  "summary_text": "My name is ano, my name is ano, artificial intelligence is transforming how we interact with technology. It can perform tasks that traditionally required human intelligence."
+}
